@@ -6,9 +6,9 @@ TODO: explain software loop. explain that each loop sets the speed
 
 PID stands for the three factors used in the calculation of the output. P = proportional, I = integral, D = derivative. The function looks like this: 
 
-`PID = kP * p + kI * i + kD * d`
+`PID = Kp * p + Ki * i + Kd * d`
 
-Where kP, kI, and kD are constant coefficients used to scale the p, i, and d values which are calculated based on the [error](Error) of the system. The error is simply the difference between the desired location and the actual location. The units used for the measurements do not matter, it could be degrees, radians, rpm, inches, cm etc. However, the units do affect the values of the coefficients. The coefficients are the values we tweak to tune the controller to behave how we want. [How to tune a PID controller](Tuning).
+Where Kp, Ki, and Kd are constant coefficients used to scale the p, i, and d values which are calculated based on the [error](Error) of the system. The error is simply the difference between the desired location and the actual location. The units used for the measurements do not matter, it could be degrees, radians, rpm, inches, cm etc. However, the units do affect the values of the coefficients. The coefficients are the values we tweak to tune the controller to behave how we want. [How to tune a PID controller](Tuning).
 
 ## More on the p, i, and d variables
 

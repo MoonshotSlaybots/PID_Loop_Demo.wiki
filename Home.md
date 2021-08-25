@@ -1,8 +1,21 @@
 # Controls
 ![controls](wiki/images/controls.jpg)
 
+### System Output
+These gears are driven by the PID controller and show the output position of the system. The bottom gear is attached to the output shaft of the servo and the top gear is attached to the rotary encoder which reads the output position back into the system.
+
+### Position Input
+
+### Flip Position 180
+This switch flips the input position by 180 degrees. The up position enables this inversion, the down position acts like normal. This switch is useful for inputting an instantaneous position change. This situation is common when setting the position to a specific location through software.
+
 ### Output On/Off
 This switch allows signals to be sent to the output servo, or blocks signals. The up position enables the output servo, down disables the output servo
+
+
+
+
+
 
 # What is a PID controller?
 A PID controller takes input from a sensor in order to drive a motor or other device, which in turn changes the sensor. This creates a [closed feedback loop](https://en.wikipedia.org/wiki/Control_theory#Open-loop_and_closed-loop_(feedback)_control) because the output 

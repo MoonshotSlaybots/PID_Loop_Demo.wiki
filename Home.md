@@ -1,4 +1,5 @@
 # Controls
+![controls](wiki/images/controls.jpg)
 
 # What is a PID controller?
 A PID controller takes input from a sensor in order to drive a motor or other device, which in turn changes the sensor. This creates a [closed feedback loop](https://en.wikipedia.org/wiki/Control_theory#Open-loop_and_closed-loop_(feedback)_control) because the output 

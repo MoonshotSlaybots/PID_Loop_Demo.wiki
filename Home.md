@@ -1,6 +1,9 @@
 # Controls
 ![controls](wiki/images/controls.jpg)
 
+### Output On/Off
+This switch allows signals to be sent to the output servo, or blocks signals. The up position enables the output servo, down disables the output servo
+
 # What is a PID controller?
 A PID controller takes input from a sensor in order to drive a motor or other device, which in turn changes the sensor. This creates a [closed feedback loop](https://en.wikipedia.org/wiki/Control_theory#Open-loop_and_closed-loop_(feedback)_control) because the output 
 of the system influences the input of the system.
